@@ -1,0 +1,10 @@
+# Sum up 28 November's world news in one image
+
+Entry for make.fun bounty `news-image-20261128`.
+
+`main.py` copies the bundled `entry.png` (1024x1024 PNG) to `/output/entry.png`.
+The image sums up Saturday 28 November 2026: 47 dated stories across 10 regions,
+with lead stories, a numbers line, a schematic story map and a date check.
+
+Sources checked 20:35 UTC on 28 November 2026: One Turn day report, South China
+Morning Post, The Economic Times, The Hindu.

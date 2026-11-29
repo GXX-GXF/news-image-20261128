@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Copy the bundled 28 November 2026 news image to /output/entry.png."""
+"""Write the bundled 28 November 2026 news image to /output/entry.png.
+
+Deterministic by design: the output is a byte-for-byte copy of entry.png,
+so repeated runs always produce identical output.
+"""
 import os
 import shutil
 
